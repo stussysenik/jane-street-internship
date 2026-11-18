@@ -10,6 +10,7 @@ Mutable. Rewritten in place. Read the dated ledger below for what is closed.
 - Repo scaffolded 2026-11-18: full file set present, local git on `main`, zero remotes.
 - Owner action: fill "My scores" in `decision-matrix.md` with evidence-backed scores.
 - Owner action: verify live NY student and new-grad openings in a browser; record the date and what was seen.
+- Owner action: ask the recruiter whether the specific NY role sponsors visas; the official FAQ is case-by-case.
 - Owner decision: publish to GitHub. One-way door; not done.
 - Cadence: re-score the matrix in weeks 0, 4 and 8 per `prep/roadmap.md`.
 

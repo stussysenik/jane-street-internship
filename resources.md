@@ -10,6 +10,9 @@ All official Jane Street pages, fetched 2026-11-18 unless noted.
   10–12 weeks, May–September, NY/London/HK, off-cycle options, 2026 videos.
 - Interviewing and FAQ: https://www.janestreet.com/join-jane-street/interviewing/
   Role-specific guides, application timeline, reapply rule, OCaml and cover-letter answers.
+  Visa question, verbatim: "Will you consider international candidates, and do you sponsor visas if needed?"
+  Answer, verbatim: "This changes from office to office, and depending on the role. Check with your recruiter if you're not sure whether we'll sponsor for the position you're considering."
+  No visa type is named on the official site and no New York-specific statement exists. Sponsorship is case-by-case until a recruiter answers for the specific role.
 - Departments: https://www.janestreet.com/join-jane-street/departments/
   Every student and new-grad department and its open-role links.
 

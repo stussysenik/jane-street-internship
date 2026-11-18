@@ -25,3 +25,7 @@ The open-roles page renders listings with JavaScript; the fetched HTML contains 
 ## 2026-11-18 — Scaffolding closed; false ticks corrected
 
 `README.md` and `DOCS.md` were missing and git was uninitialized while `tasks/plan.md` showed Tasks 9 and 10 complete. Wrote both docs, ran `git init` (branch `main`, zero remotes) and removed the tick glyphs from `tasks/plan.md`. `DOCS.md` is now the only ledger. No GitHub remote was created; that stays an owner decision.
+
+## 2026-11-18 — Sponsorship is case-by-case, not a published policy
+
+The Interviewing FAQ is the only official page that addresses visas. It says sponsorship "changes from office to office, and depending on the role" and tells candidates to check with the recruiter. No visa type is named and no New York-specific statement exists. Recorded under the FAQ link in `resources.md`. Treat sponsorship as an open question for the recruiter, not a reason to drop New York. Supersedes any assumption of a blanket yes or no.
