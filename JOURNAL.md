@@ -1,0 +1,27 @@
+# JOURNAL — why
+
+Append-only, dated. A changed mind is a new entry that names the one it supersedes.
+
+## 2026-11-18 — Built from primary sources, not internet folklore
+
+Fetched the official internships, interviewing, departments, SWE-prep and trading-interview pages plus the Probability & Markets PDF. Jane Street's own SWE page says much of the interview information online is outdated or wrong. Websearch returned HTTP 402 that day, so no secondary summaries were used. Every fact here resolves to a URL in `resources.md`.
+
+## 2026-11-18 — The matrix allocates study time, not applications
+
+The interviewing FAQ says an application is considered for all open roles globally and candidates are often considered by more than one team. Asking "which role should I apply to" is therefore the wrong question. The matrix ranks where to spend hours. Supersedes any single-role application framing.
+
+## 2026-11-18 — Two playbooks because two different tests exist
+
+SWE: real code in a known language, open-ended collaboration, no mental math, no logic puzzles, no OCaml bonus, no advanced degree needed. Trading: phone then in-person, probability, statistics, coding, data analysis, general interests, no finance background or higher-level math required. Research mixes both. Separate playbooks keep each honest.
+
+## 2026-11-18 — Private means local
+
+`git init`, no remote, `.gitignore` excludes resumes and application answers. Publishing to GitHub is a one-way door left to the owner.
+
+## 2026-11-18 — Live openings were not machine-readable
+
+The open-roles page renders listings with JavaScript; the fetched HTML contains only filter controls. The exact URL is recorded and a browser check is a required task, not an assumed fact.
+
+## 2026-11-18 — Scaffolding closed; false ticks corrected
+
+`README.md` and `DOCS.md` were missing and git was uninitialized while `tasks/plan.md` showed Tasks 9 and 10 complete. Wrote both docs, ran `git init` (branch `main`, zero remotes) and removed the tick glyphs from `tasks/plan.md`. `DOCS.md` is now the only ledger. No GitHub remote was created; that stays an owner decision.

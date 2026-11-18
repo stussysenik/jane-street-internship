@@ -1,0 +1,49 @@
+# Projects
+
+One or two finished projects beat a folder of starters. Done means it runs, has a README, and you can explain every design decision.
+
+Pick from the tracks your matrix ranked highest.
+
+## For the SWE track
+
+### Limit order book and matcher
+
+- Implement an order book with add, cancel and match on price-time priority.
+- Track bid and offer, spread and depth; expose them as a simple view.
+- Why it signals: real data structures, correctness under edge cases, a domain Jane Streeters recognize.
+- Done: a test suite that covers partial fills, cancels and crossed books, plus a README explaining the data structure choice.
+
+### Event-driven replay tool
+
+- Read a stream of timestamped events and replay them deterministically at adjustable speed.
+- Why it signals: systems thinking, time handling, reproducible debugging.
+- Done: same input produces the same output on every run; a documented decision about ordering.
+
+## For the quantitative track
+
+### Probability puzzle solver
+
+- Implement small simulators for the guide's problems: dice sums, waiting times, simple games.
+- Compare simulation with the analytic answer.
+- Why it signals: numeracy plus code, and respect for checking an answer two ways.
+- Done: a table of simulated versus analytic results with error explained.
+
+### Market-making toy
+
+- A simple quoting agent with inventory and a spread that responds to inventory.
+- Add an informed counterparty and show how the agent's losses change.
+- Why it signals: makes the Making Markets and Adverse Selection chapters concrete.
+- Done: a short write-up of one parameter change and its effect.
+
+## For either track
+
+### Functional-language exploration, after the interview
+
+- Write a small program in OCaml or another functional language purely to understand the ideas.
+- Why it signals: intellectual curiosity, not interview optics.
+- Explicitly not interview prep. Jane Street awards no bonus for OCaml and strongly encourages using your strongest language in the interview.
+- Done: a program that does something real and a note on one idea that did not exist in your main language.
+
+## Selection rule
+
+Choose one project that matches your top matrix row. Spend weeks 4–8 on it. If a second project is genuinely useful, start it only after the first one is finished and explained.

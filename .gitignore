@@ -1,0 +1,12 @@
+# Personal data — never commit unless the owner explicitly decides to
+resume*
+application-answers*
+offer*
+personal/
+tracking/private/
+
+# Local tooling
+.DS_Store
+*.swp
+__pycache__/
+node_modules/
