@@ -33,3 +33,7 @@ The Interviewing FAQ is the only official page that addresses visas. It says spo
 ## 2026-11-19 — Matrix filled from a stated thesis, not from a self-report
 
 The owner accepted the SWE-first direction, so the blank "My scores" table is now a provisional thesis with every cell labeled. It is not a claim about the owner's skills. C7 and C8 are flagged unverified because the live list is JavaScript-rendered. Topic order and the first portfolio project follow from the ranking: limit order book and matcher, weeks 4–8, with four milestones and checkable evidence. Supersedes the blank table and the unpicked project list.
+
+## 2026-11-19 — Published private, verified remote tip
+
+The owner asked to push everything. Created `stussysenik/jane-street-internship` as a private repo (default branch `main`, admin access) from the active `stussysenik` account and pushed. `git ls-remote origin refs/heads/main` matched the local tip `e1edafb…` exactly. Account choice is reversible with `gh repo transfer`, so it did not block. Supersedes the 2026-11-18 "Private means local" entry and the 2026-11-18 "publish to GitHub" owner decision.
