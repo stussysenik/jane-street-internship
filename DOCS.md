@@ -8,7 +8,7 @@ Role: the developer's board and the project's only ledger. `README.md` = what,
 Mutable. Rewritten in place. Read the dated ledger below for what is closed.
 
 - Repo scaffolded 2026-11-18: full file set present, local git on `main`, zero remotes.
-- Owner action: fill "My scores" in `decision-matrix.md` with evidence-backed scores.
+- Owner action: confirm or replace the provisional scores in `decision-matrix.md`; 4s and 5s need evidence.
 - Owner action: verify live NY student and new-grad openings in a browser; record the date and what was seen.
 - Owner action: ask the recruiter whether the specific NY role sponsors visas; the official FAQ is case-by-case.
 - Owner decision: publish to GitHub. One-way door; not done.
@@ -30,3 +30,4 @@ Append-only. A tick is a claim. Open tasks live in `## Active`, not here.
 - [x] 2026-11-18 — Task 8: Wrote `interview/swe.md`, `interview/trading.md`, `interview/question-bank.md`.
 - [x] 2026-11-18 — Task 9: Wrote `resources.md`, `DOCS.md`, `JOURNAL.md`, `README.md`, `.gitignore`.
 - [x] 2026-11-18 — Task 10: Ran `git init`; verified zero remotes on `main`.
+- [x] 2026-11-19 — Filled the provisional SWE-first matrix, ranked topics and picked the first portfolio project.

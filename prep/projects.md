@@ -44,6 +44,31 @@ Pick from the tracks your matrix ranked highest.
 - Explicitly not interview prep. Jane Street awards no bonus for OCaml and strongly encourages using your strongest language in the interview.
 - Done: a program that does something real and a note on one idea that did not exist in your main language.
 
+## Recommended pick: limit order book and matcher
+
+SWE ranks first in the working matrix, so pick the SWE project with the strongest domain signal.
+
+Why this one:
+
+- Real data structures and correctness under edge cases, which is what the SWE interview tests.
+- A setting Jane Streeters already know, so no time goes to explaining the domain.
+- Open-ended. You decide what "done" means, which is the skill being measured.
+
+Milestones, weeks 4–8:
+
+- M1: add and cancel orders; expose best bid, best offer and spread. Tests for an empty book.
+- M2: price-time priority matching, partial fills and a resting remainder. Tests for partial and full fills.
+- M3: edge cases — zero quantity, duplicate order ids, cancel of a filled order, crossed book.
+- M4: a view that prints the book, and a README explaining one design decision and one tradeoff.
+
+Evidence to show:
+
+- A passing test suite.
+- The README that `prep/coding.md` requires.
+- A three-minute recording of you explaining the code without notes.
+
+Done means all four milestones pass and you can change one design choice on the fly and explain the consequence.
+
 ## Selection rule
 
 Choose one project that matches your top matrix row. Spend weeks 4–8 on it. If a second project is genuinely useful, start it only after the first one is finished and explained.

@@ -29,3 +29,7 @@ The open-roles page renders listings with JavaScript; the fetched HTML contains 
 ## 2026-11-18 — Sponsorship is case-by-case, not a published policy
 
 The Interviewing FAQ is the only official page that addresses visas. It says sponsorship "changes from office to office, and depending on the role" and tells candidates to check with the recruiter. No visa type is named and no New York-specific statement exists. Recorded under the FAQ link in `resources.md`. Treat sponsorship as an open question for the recruiter, not a reason to drop New York. Supersedes any assumption of a blanket yes or no.
+
+## 2026-11-19 — Matrix filled from a stated thesis, not from a self-report
+
+The owner accepted the SWE-first direction, so the blank "My scores" table is now a provisional thesis with every cell labeled. It is not a claim about the owner's skills. C7 and C8 are flagged unverified because the live list is JavaScript-rendered. Topic order and the first portfolio project follow from the ranking: limit order book and matcher, weeks 4–8, with four milestones and checkable evidence. Supersedes the blank table and the unpicked project list.

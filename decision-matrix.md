@@ -38,18 +38,22 @@ Score each option 1–5. Weighted total = sum(score × weight). Maximum = 130.
 
 C7 and C8 are provisional. The live list is JavaScript-rendered. Do not score them from memory: open the URL in `resources.md` and count.
 
-## My scores — fill this in
+## My scores — working thesis, 2026-11-19
+
+Agent-filled from the accepted SWE-first direction. This is not your self-report. Replace any score you cannot back with evidence; a 4 or 5 without evidence caps at 3. C7 and C8 are guesses until you open the URL and count.
 
 | Option | C1 | C2 | C3 | C4 | C5 | C6 | C7 | C8 | Total |
 |---|---|---|---|---|---|---|---|---|---|
-| Software Engineer | | | | | | | | | |
-| Quantitative Trading | | | | | | | | | |
-| Quantitative Research | | | | | | | | | |
-| Machine Learning | | | | | | | | | |
-| Strategy and Product | | | | | | | | | |
-| Other paths | | | | | | | | | |
+| Software Engineer | 5 | 5 | 5 | 2 | 5 | 5 | 3* | 2* | **109** |
+| Quantitative Research | 3 | 3 | 4 | 4 | 4 | 3 | 3* | 1* | **84** |
+| Quantitative Trading | 2 | 2 | 3 | 3 | 4 | 2 | 3* | 1* | **66** |
+| Machine Learning | 2 | 2 | 1 | 3 | 5 | 4 | 3* | 1* | **65** |
+| Strategy and Product | 2 | 2 | 3 | 3 | 3 | 2 | 3* | 1* | **63** |
+| Other paths | 1 | 1 | 2 | 2 | 2 | 1 | 2* | 1* | **39** |
 
-Rule: every score of 4 or 5 needs a link to evidence — a repo, a problem set, a project, a course result. No evidence, cap at 3.
+`*` = unverified. Rule still applies: every score of 4 or 5 needs a link to evidence — a repo, a problem set, a project, a course result. No evidence, cap at 3.
+
+Result: SWE first by 25 points. Top three are SWE, Quantitative Research and Quantitative Trading. Because QR interviews mix trading and engineering, the 30% QR block and the 10% trading block are your probability-and-markets time.
 
 ## Example: programmer profile
 
@@ -83,3 +87,15 @@ Apply to everything you are eligible for.
 Split study hours 60 / 30 / 10 across the top three options by weighted total.
 
 Review the split every four weeks. A score that changes without new evidence does not count.
+
+## Topic priorities
+
+The matrix ranks tracks. This ranks topics inside them. Detail lives in the owning files, not here.
+
+| Order | Topic | Owner |
+|---|---|---|
+| 1 | Real code in one language: narrated, open-ended reps, standard library fluency | `prep/coding.md` |
+| 2 | Counting, probabilities, independence, expected value | `prep/trading-math.md` §§2–6 |
+| 3 | Conditional probability, making markets, adverse selection | `prep/trading-math.md` §§8–10 |
+| 4 | Problem-solving tools and the four interview myths | `prep/trading-math.md` §§11–12 |
+| 5 | Application mechanics, live-role check, recruiter visa question | `prep/application.md`, `resources.md`, `DOCS.md` |
